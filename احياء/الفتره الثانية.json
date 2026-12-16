@@ -302,6 +302,7 @@
   {
     "type": "choice",
     "question": "26/ أي الكلمات التالية لا تصف النبات في الصورة السابقة:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_26.jpg",
     "options": [
       "لا وعائي",
       "لا بذري",
@@ -314,6 +315,7 @@
   {
     "type": "choice",
     "question": "27/ في أي أقسام النباتات البذرية تتوقع وجود التركيب الموضح في الصورة السابقة:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_27.jpg",
     "options": [
       "النباتات المخروطية",
       "السيكادات",
@@ -326,6 +328,7 @@
   {
     "type": "choice",
     "question": "28/ أي المصطلحات التالية تناسب ملء الفراغ في الشكل السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_28.jpg",
     "options": [
       "منتجة للبذور",
       "زهرية",
@@ -710,6 +713,7 @@
   {
     "type": "choice",
     "question": "14/ ما نوع بذور الأجاص المشار إليها بسهم في الصورة السابقة:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_14.jpg",
     "options": [
       "برنشيمة",
       "كولنشيمة",
@@ -722,6 +726,7 @@
   {
     "type": "choice",
     "question": "15/ إذا قطعنا ساق نبات زهري بشكل عرضي و أضفنا عليه محلول أزرق أي جزء يتلون أولا: استخدمي الصورة السابقة للإجابة",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_15.jpg",
     "options": [
       "4",
       "1",
@@ -1034,6 +1039,7 @@
   {
     "type": "choice",
     "question": "41/ أي الأشكال السابقة يعبر عن انتحاء أرضي سالب:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_41.jpg",
     "options": [
       "D",
       "B",
@@ -1046,6 +1052,7 @@
   {
     "type": "choice",
     "question": "42/ المسؤول عن انتحاء النبتة في الشكل السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_42.jpg",
     "options": [
       "الايثيلين",
       "الأكسين",
@@ -1058,6 +1065,7 @@
   {
     "type": "choice",
     "question": "43/ نبتت بذور نبات عنب عند درجة حرارة قريبة من درجة التجمد ما أفضل نسبة إنبات متوقعة في هذه الحالة حسب البيانات في الجدول السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_43.jpg",
     "options": [
       "20 يوم",
       "10 أيام",
@@ -1070,6 +1078,7 @@
   {
     "type": "choice",
     "question": "44/ ما المسؤول عن ميلان النبات في الصورة السابقة:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_44.jpg",
     "options": [
       "استجابة للمثيرات",
       "انتحاء أرضي",
@@ -1082,6 +1091,7 @@
   {
     "type": "choice",
     "question": "45/ صفة الانتحاء الأرضي:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_45.jpg",
     "options": [
       "الساق سالب والجذر موجب",
       "الساق موجب و الجذر سالب",
@@ -1094,6 +1104,7 @@
   {
     "type": "choice",
     "question": "46/ الشكل السابق يوضح قطاع في جذر نبات أي الأرقام يشير إلى الجزء الذي يوجد فيه هرمون الأكسين بتراكيز عالية:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_46.jpg",
     "options": [
       "3",
       "4",
@@ -1106,6 +1117,7 @@
   {
     "type": "choice",
     "question": "47/ أي التراكيب في الرسم السابق تنتج خلايا ينجم عنها زيادة في طول الجذر:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_47.jpg",
     "options": [
       "1",
       "2",
@@ -1118,6 +1130,7 @@
   {
     "type": "choice",
     "question": "48/ في الشكل السابق الانتحاء من النوع:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_48.jpg",
     "options": [
       "الأرضي",
       "اللمسي",
@@ -1130,6 +1143,7 @@
   {
     "type": "choice",
     "question": "49/ الذي جعل النبات يستطيل هو هرمون :",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_49.jpg",
     "options": [
       "السايتوكاينينات",
       "الأكسين",
@@ -1142,6 +1156,7 @@
   {
     "type": "choice",
     "question": "50/ ما الذي تبينه الصورة السابقة:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_50.jpg",
     "options": [
       "سقوط الأوراق",
       "استجابة الحركة",
@@ -1166,6 +1181,7 @@
   {
     "type": "choice",
     "question": "52/ الانتحاء في الصورة السابقة يكون بسبب :",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_52.jpg",
     "options": [
       "الرطوبة",
       "الجاذبية",
@@ -1190,6 +1206,7 @@
   {
     "type": "choice",
     "question": "54/ ما أسم الجزء المشار إليه بالرقم 2 في الشكل السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_54.jpg",
     "options": [
       "القلنسوة",
       "القشرة",
@@ -1202,6 +1219,7 @@
   {
     "type": "choice",
     "question": "55/ ما العلاقة بين الرقم 1 و 2 في الشكل السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_55.jpg",
     "options": [
       "مثير واستجابة",
       "تكافل",
@@ -1214,6 +1232,7 @@
   {
     "type": "choice",
     "question": "56/ ما نوع الاستجابة في الشكل السابق:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_56.jpg",
     "options": [
       "نمو",
       "استجابة للرطوبة",
@@ -1226,6 +1245,7 @@
   {
     "type": "choice",
     "question": "57/ الانتحاء في الصورة السابقة يكون بسبب:",
+    "image": "https://raw.githubusercontent.com/elyas-hassan/gproject/main/%D8%A7%D8%AD%D9%8A%D8%A7%D8%A1/two_57.jpg",
     "options": [
       "الضوء",
       "الجاذبية",
